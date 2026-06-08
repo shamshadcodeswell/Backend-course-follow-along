@@ -1,0 +1,24 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "follow along backend course + project",
+  "keywords": [
+    "JavaScript",
+    "Backend"
+  ],
+  "homepage": "https://github.com/shamshadcodeswell/Backend-course-follow-along#readme",
+  "bugs": {
+    "url": "https://github.com/shamshadcodeswell/Backend-course-follow-along/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shamshadcodeswell/Backend-course-follow-along.git"
+  },
+  "license": "ISC",
+  "author": "Shamshad",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
