@@ -2,6 +2,7 @@
   "name": "backend",
   "version": "1.0.0",
   "description": "follow along backend course + project",
+  "type": "commonjs",
   "keywords": [
     "JavaScript",
     "Backend"
@@ -16,9 +17,11 @@
   },
   "license": "ISC",
   "author": "Shamshad",
-  "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "nodemon src/index.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
   }
 }
